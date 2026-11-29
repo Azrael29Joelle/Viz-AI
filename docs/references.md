@@ -31,6 +31,19 @@ Checked in the PubMed abstracts on 2026-11-19. Open the full text before present
 
 [12] G. C. Fonarow *et al.*, "Door-to-needle times for tissue plasminogen activator administration and clinical outcomes in acute ischemic stroke before and after a quality improvement initiative," *JAMA*, vol. 311, no. 16, pp. 1632–1640, 2014, doi: 10.1001/jama.2014.3203.
 
+## Added for the PESTLE + SWOT analysis (2026-11-29, issue #36)
+Web and regulatory sources, checked online on 2026-11-29. Vendor and law-firm pages are marked; prefer the official source when presenting.
+
+[13] Spok, "Clinical alerting software that routes the right alert to the right clinician," product page. [Online]. Available: https://resources.spok.com/clinical-alerting (vendor source)
+
+[14] U.S. Food and Drug Administration, "510(k) K243270: TigerConnect Alarm Management," Class II, 21 CFR 870.2300, Sept. 30, 2025. [Online]. Available: https://www.accessdata.fda.gov/cdrh_docs/pdf24/K243270.pdf
+
+[15] Library of Congress, "Israel: Amendment to Privacy Protection Law goes into effect," *Global Legal Monitor*, Nov. 17, 2025. [Online]. Available: https://www.loc.gov/item/global-legal-monitor/2025-11-17/israel-amendment-to-privacy-protection-law-goes-into-effect/
+
+[16] Gibson Dunn, "EU AI Act Omnibus agreement: Postponed high-risk deadlines and other key changes," 2026. [Online]. Available: https://www.gibsondunn.com/eu-ai-act-omnibus-agreement (law-firm summary; check the Official Journal)
+
+[17] Baxter International Inc., "System and method for notification and escalation of medical data," U.S. Patent 8,775,196 B2, Jul. 8, 2014. [Online]. Available: https://patents.google.com/patent/US8775196B2/en
+
 ## Candidates for later slides (verify before use)
 | Source | Use | Status |
 | --- | --- | --- |
