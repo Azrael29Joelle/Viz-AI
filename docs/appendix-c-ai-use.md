@@ -19,6 +19,7 @@ The course requires that **every** use of AI is declared, with the tool and the 
 | TODO | Doaa | TODO | Article summaries (`docs/research/article-summaries.md`) and the Murray 2020 summary PDF | TODO | TODO: check against the original papers |
 | TODO | Team | Perplexity | Claim 1: does Viz.ai auto-escalate unanswered alerts? | Prompt 1 from `docs/research/VizAI_Project_Research.md` | TODO: open each source |
 | TODO | Team | Perplexity or GPT | Technological feasibility check, academic sources only (lecture assignment) | Prompt in section 12 of the research file | TODO |
+| 2026-11-29 | Hiba | Claude (Anthropic), Claude in Chrome | Issue #38: checked sources [3], [4], [6]-[10], [12] against PubMed/PMC/publisher pages; revised PESTLE S + E on the wiki; added refs [18], [19] | "شوف انا اخدت المهمه 38 اعملها" + "طب اعمل كلشي" (TODO: add screenshot) | TODO: Koca combined DNT (23.0) in full text, Wang 2026 scale, authors of [19] |
 
 (Rows marked TODO were written from what the repo says. The person who did the work should correct the date, tool and prompt.)
 
@@ -28,3 +29,5 @@ Write 3-4 sentences before the final: where AI was wrong or unsure, and how we c
 - "65% lower chance" was corrected to "65% lower odds".
 - "Only 26% within 90 minutes" was not in the abstract, so it was dropped until the full text is checked.
 - The research file said Target: Stroke cut door-to-needle time from 74 to 59 minutes; the JAMA abstract gives medians of 77 to 67 minutes. We use the abstract.
+- Issue #38: the draft said every minute of delay "costs money" [8], [9]. The papers show the loss is in healthy life and net monetary benefit; costs stay about the same. We also found that [10] compares thrombectomy with no thrombectomy, not faster with slower treatment, and that [7] is about ICU monitor alarms, not alerts to on-call doctors. The wording was corrected.
+- 
