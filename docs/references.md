@@ -57,3 +57,27 @@ Web and regulatory sources, checked online on 2026-11-29. Vendor and law-firm pa
 | Murray et al., *J. NeuroInterv. Surg.*, 2020 | AI detection accuracy (background) | The repo PDF is a summary; check the DOI (it is missing a dash in the PDF) and the numbers in the original |
 
 Full details and summaries are in [`research/ScienceDirect_Literature_2026-11-09.md`](research/ScienceDirect_Literature_2026-11-09.md) and [`research/VizAI_Project_Research.md`](research/VizAI_Project_Research.md).
+
+## Added for the competitor comparison (issue #39)
+
+[20] Viz.ai, “Enabling Faster Care Coordination for Vascular Care Teams,” p. 5. [Online]. Available: https://www.viz.ai/wp-content/uploads/2023/09/Enabling_Faster_Care_Coordination_for_Vascular_Care_Teams.pdf#page=5
+
+[21] Viz.ai, “Extended Stroke Workflow Brochure.” [Online]. Available: https://www.viz.ai/data-sheets/pager-link-analytics-extended-stroke-workflow-brochure
+
+[22] RapidAI, “RapidAI product brochure,” p. 5. [Online]. Available: https://www.rapidai.com/hubfs/Events/RapidAI_Brochure_071822_A4.pdf#page=5
+
+[23] Brainomix, “Brainomix 360 Triage Stroke.” [Online]. Available: https://www.brainomix.com/content-hub/docs/triage-stroke-fda-clearance
+
+[24] Brainomix, “e-ASPECTS user manual,” p. 15. [Online]. Available: https://www.brainomix.com/media/fvnctbbw/e-aspects-user-manual-v120-uk.pdf#page=15
+
+[25] Brainomix, “Frequently Asked Questions,” Brainomix 360 Vantage. [Online]. Available: https://www.brainomix.com/support/trust-center/faq
+
+[26] Aidoc, “Aidoc and icometrix Team Up to Transform Stroke Care Coordination.” [Online]. Available: https://www.aidoc.com/about/news/aidoc-and-icometrix-stroke-care-coordination/
+
+[27] Aidoc, “Care Coordination.” [Online]. Available: https://www.aidoc.com/platform/care-coordination/
+
+[28] Aidoc, “Introducing Aidoc Analytics.” [Online]. Available: https://www.aidoc.com/learn/product-information/introducing-aidoc-analytics/
+
+[29] Spok, “Emergency Notification.” [Online]. Available: https://www.spok.com/solutions/emergency-notification/
+
+[30] TigerConnect, “Alarm Management.” [Online]. Available: https://tigerconnect.com/products/alarm-management/
