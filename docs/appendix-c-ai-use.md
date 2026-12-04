@@ -23,6 +23,7 @@ The course requires that **every** use of AI is declared, with the tool and the 
 | 2026-12-01 | Cleo | ChatGPT (OpenAI) | Issue #39: reviewed public competitor documentation and drafted SWOT strengths and weaknesses, backlog tasks, and KPIs. | [Prompt screenshots](appendix-c/2026-12-01_cleo_chatgpt.png) | Full-text check of [6] pending. |
 | 2026-12-02 | Cleo | ChatGPT (OpenAI) | Issue #39: helped place the wiki edits, format the competitor references, and fill in Appendix C. | [Prompt screenshots](appendix-c/2026-12-02_cleo_chatgpt.png) | Checked that the saved wiki includes the competitor table, revised SWOT, backlog, and KPIs. |
 (Rows marked TODO were written from what the repo says. The person who did the work should correct the date, tool and prompt.)
+| 2026-12-04 | Doaa | ChatGPT (OpenAI) | Issue #37: drafted and reviewed PESTLE Political (P) and Economic (E) sections, including Israeli digital-health policy, public hospital procurement, hospital budgets and staffing constraints, and the economic impact of stroke treatment delays using references [8]-[10]. | [Prompt screenshots](appendix-c/2026-12-04_doaa_chatgpt.png) | Economic figures reviewed against the cited papers; full-text verification and verification of Israeli policy and procurement sources still pending. |
 
 ## Critical use of AI (graded under rubric 7)
 Write 3-4 sentences before the final: where AI was wrong or unsure, and how we caught it. Examples we already have:
