@@ -82,10 +82,11 @@ Full details and summaries are in [`research/ScienceDirect_Literature_2026-11-09
 
 [30] TigerConnect, “Alarm Management.” [Online]. Available: https://tigerconnect.com/products/alarm-management/
 
-[31] Israeli Ministry of Health, "National Program for Promoting Digital Health in Israel." [Online]. Available: Official Ministry of Health source.
 
-[32] Israeli Ministry of Health, "Israel's National Digital Health Strategy." [Online]. Available: Official Ministry of Health source.
+[31] Israeli Ministry of Health, "The Government has Approved a National Program for Promoting the Digital Health Field," Mar. 25, 2018. [Online]. Available: https://www.gov.il/en/pages/25032018_2
 
-[33] Israeli Ministry of Health, "Public Tenders and Procurement Procedures." [Online]. Available: Official Ministry of Health source.
+[32] Government of Israel, "The National Digital Program of the Government of Israel," Ministry for Social Equality, 2017, sec. "Improve Health by Digital Means." [Online]. Available: https://www.gov.il/BlobFolder/news/digital_israel_national_plan/en/The%20National%20Digital%20Program%20of%20the%20Government%20of%20Israel.pdf
 
-[34] Israeli Ministry of Finance, "Ministry of Health Budget Proposal for 2026." [Online]. Available: Official government budget source.
+[33] Israeli Ministry of Health, "Tenders." [Online]. Available: https://www.gov.il/he/departments/topics/tenders-sub
+
+[34] Israeli Ministry of Health, "Ministry of Health Budget Proposal for 2026." [Online]. Available: https://www.gov.il/BlobFolder/dynamiccollectorresultitem/ministry-of-health-proposal-2026/he/state-budget_2026_Files_ministry-of-health-proposal-2026.pdf
