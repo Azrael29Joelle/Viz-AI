@@ -81,3 +81,11 @@ Full details and summaries are in [`research/ScienceDirect_Literature_2026-11-09
 [29] Spok, “Emergency Notification.” [Online]. Available: https://www.spok.com/solutions/emergency-notification/
 
 [30] TigerConnect, “Alarm Management.” [Online]. Available: https://tigerconnect.com/products/alarm-management/
+
+[31] Israeli Ministry of Health, "National Program for Promoting Digital Health in Israel." [Online]. Available: Official Ministry of Health source.
+
+[32] Israeli Ministry of Health, "Israel's National Digital Health Strategy." [Online]. Available: Official Ministry of Health source.
+
+[33] Israeli Ministry of Health, "Public Tenders and Procurement Procedures." [Online]. Available: Official Ministry of Health source.
+
+[34] Israeli Ministry of Finance, "Ministry of Health Budget Proposal for 2026." [Online]. Available: Official government budget source.
