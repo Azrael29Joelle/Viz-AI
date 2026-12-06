@@ -58,6 +58,12 @@ Web and regulatory sources, checked online on 2026-11-29. Vendor and law-firm pa
 
 Full details and summaries are in [`research/ScienceDirect_Literature_2026-11-09.md`](research/ScienceDirect_Literature_2026-11-09.md) and [`research/VizAI_Project_Research.md`](research/VizAI_Project_Research.md).
 
+## Added for PESTLE Social + Environmental (2026-11-29, issue #38, Hiba)
+
+[18] T. M. Dall *et al.*, "Supply and demand analysis of the current and future US neurology workforce," *Neurology*, vol. 81, no. 5, pp. 470–478, 2013, doi: 10.1212/WNL.0b013e318294b1cf.
+
+[19] Nissinen *et al.*, "The climate impacts of healthcare digitalization: A scoping review," *Digital Health*, vol. 11, 2025, doi: 10.1177/20552076251364666.
+
 ## Added for the competitor comparison (issue #39)
 
 [20] Viz.ai, “Enabling Faster Care Coordination for Vascular Care Teams,” p. 5. [Online]. Available: https://www.viz.ai/wp-content/uploads/2023/09/Enabling_Faster_Care_Coordination_for_Vascular_Care_Teams.pdf#page=5
@@ -82,6 +88,7 @@ Full details and summaries are in [`research/ScienceDirect_Literature_2026-11-09
 
 [30] TigerConnect, “Alarm Management.” [Online]. Available: https://tigerconnect.com/products/alarm-management/
 
+## Added for PESTLE Political + Economic (2026-12-05, issue #37, Doaa)
 
 [31] Israeli Ministry of Health, "The Government has Approved a National Program for Promoting the Digital Health Field," Mar. 25, 2018. [Online]. Available: https://www.gov.il/en/pages/25032018_2
 
@@ -90,3 +97,5 @@ Full details and summaries are in [`research/ScienceDirect_Literature_2026-11-09
 [33] Israeli Ministry of Health, "Tenders." [Online]. Available: https://www.gov.il/he/departments/topics/tenders-sub
 
 [34] Israeli Ministry of Health, "Ministry of Health Budget Proposal for 2026." [Online]. Available: https://www.gov.il/BlobFolder/dynamiccollectorresultitem/ministry-of-health-proposal-2026/he/state-budget_2026_Files_ministry-of-health-proposal-2026.pdf
+
+[35] MobiHealthNews, "A 'gold mine' of data is driving Israel's billion-shekel bet on digital health," 2018. [Online]. Available: https://www.mobihealthnews.com/content/gold-mine-data-driving-israels-billion-shekel-bet-digital-health (source for the EITAN project, the successor to OFEK)
