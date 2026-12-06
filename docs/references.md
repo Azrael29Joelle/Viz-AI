@@ -99,3 +99,9 @@ Full details and summaries are in [`research/ScienceDirect_Literature_2026-11-09
 [34] Israeli Ministry of Health, "Ministry of Health Budget Proposal for 2026." [Online]. Available: https://www.gov.il/BlobFolder/dynamiccollectorresultitem/ministry-of-health-proposal-2026/he/state-budget_2026_Files_ministry-of-health-proposal-2026.pdf
 
 [35] MobiHealthNews, "A 'gold mine' of data is driving Israel's billion-shekel bet on digital health," 2018. [Online]. Available: https://www.mobihealthnews.com/content/gold-mine-data-driving-israels-billion-shekel-bet-digital-health (source for the EITAN project, the successor to OFEK)
+
+## Added for the regulatory part (2026-12-06, issue #36)
+
+[36] U.S. Food and Drug Administration, "Clinical Decision Support Software: Guidance for Industry and Food and Drug Administration Staff," final guidance, Jan. 2026 (issued Jan. 6, re-issued Jan. 29; replaces the Sept. 2022 version). [Online]. Available: https://www.fda.gov/regulatory-information/search-fda-guidance-documents/clinical-decision-support-software
+
+[37] Emergo by UL, "Medical device registration and approval in Israel." [Online]. Available: https://www.emergobyul.com/services/medical-device-registration-and-approval-israel (consultancy source; check AMAR's own pages before a real filing)
