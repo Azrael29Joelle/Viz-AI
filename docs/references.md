@@ -105,3 +105,34 @@ Full details and summaries are in [`research/ScienceDirect_Literature_2026-11-09
 [36] U.S. Food and Drug Administration, "Clinical Decision Support Software: Guidance for Industry and Food and Drug Administration Staff," final guidance, Jan. 2026 (issued Jan. 6, re-issued Jan. 29; replaces the Sept. 2022 version). [Online]. Available: https://www.fda.gov/regulatory-information/search-fda-guidance-documents/clinical-decision-support-software
 
 [37] Emergo by UL, "Medical device registration and approval in Israel." [Online]. Available: https://www.emergobyul.com/services/medical-device-registration-and-approval-israel (consultancy source; check AMAR's own pages before a real filing)
+
+## Added for the strategy and marketing assignments (2026-12-14, issues #42-#47)
+Checked online on 2026-12-14. Market reports are commercial forecasts and vendor pages are the companies' own claims; say so when presenting.
+
+[38] MarketsandMarkets, "Stroke AI Market," market report page. [Online]. Available: https://www.marketsandmarkets.com/Market-Reports/stroke-ai-market-144234354.html (commercial forecast: $0.32B in 2025, $1.60B in 2030, CAGR 38.4%)
+
+[39] Fortune Business Insights, "AI in Stroke Triage Market," updated Nov. 23, 2026. [Online]. Available: https://www.fortunebusinessinsights.com/ai-in-stroke-triage-market-117932 (commercial forecast: $602.4M in 2025, $7.2B in 2034, CAGR 31.74%)
+
+[40] Grand View Research, "Clinical Communication and Collaboration Market," updated May 2026. [Online]. Available: https://www.grandviewresearch.com/industry-analysis/clinical-communication-collaboration-market (commercial forecast: CAGR 18.1% for 2025-2030)
+
+[41] R. Y. Hsia, N. Sarkar, and Y.-C. Shen, "Provision of stroke care services by community disadvantage status in the US, 2009-2022," *JAMA Netw. Open*, vol. 7, no. 7, Art. no. e2421010, 2024, doi: 10.1001/jamanetworkopen.2024.21010.
+
+[42] State Comptroller of Israel, "Stroke – Treatment and Rehabilitation," abstract, Jul. 2024, pp. 143-152. [Online]. Available: https://library.mevaker.gov.il/sites/DigitalLibrary/Documents/2024/2024.07-75A/EN/2024.07-75A-206-Stroke-Taktzir-EN.pdf
+
+[43] C. E. Pelzl, E. W. Christensen, A. R. Drake, E. Y. Rula, P. C. Sanelli, and M. X. Sanmartin, "Patient and facility factors associated with uptake of NTAP-billed AI to identify suspected LVO in ischemic stroke," *AJNR Am. J. Neuroradiol.*, online ahead of print, Jun. 24, 2026, doi: 10.3174/ajnr.A9494. (abstract only)
+
+[44] Viz.ai, home page. [Online]. Available: https://www.viz.ai/ (vendor source: 2,000 hospitals and health systems)
+
+[45] RapidAI, home page. [Online]. Available: https://www.rapidai.com/ (vendor source: 2,500+ hospitals globally)
+
+[46] PerfectServe, "Using Team Alerts to Reduce Time to Treatment for Acute Stroke Patients," case study. [Online]. Available: https://www.perfectserve.com/case-study/hospital-stroke-alert/ (vendor source, one unnamed 772-bed hospital)
+
+[47] TigerConnect, "How to Accelerate Your Stroke Response Time by Up to 50%," infographic, 2022. [Online]. Available: https://tigerconnect.com/wp-content/uploads/2023/01/Stroke-Workflow-Comparison-Infographic.pdf (vendor source)
+
+[48] Pulsara, "Stroke." [Online]. Available: https://www.pulsara.com/stroke (vendor source)
+
+[49] E. M. Rogers, *Diffusion of Innovations*, 5th ed. New York, NY, USA: Free Press, 2003.
+
+[50] G. A. Moore, *Crossing the Chasm*, 3rd ed. New York, NY, USA: HarperBusiness, 2014.
+
+[51] Centers for Medicare & Medicaid Services, "Medicare Program; Hospital Inpatient Prospective Payment Systems... Final Policy Changes and Fiscal Year 2021 Rates," *Fed. Regist.*, vol. 85, p. 58432, Sep. 18, 2020. [Online]. Available: https://www.federalregister.gov/d/2020-19637 (see the section on ContaCT, the first Viz.ai stroke product: $25,000 per year per hospital is used as a worked example, not as a published price)
