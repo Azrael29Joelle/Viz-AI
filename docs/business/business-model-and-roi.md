@@ -11,7 +11,7 @@
 | **Who pays?** | The hospital (stroke centre or its management), not the patient. In Israel: the hospital or the health-system group it belongs to |
 | **Who uses it?** | On-call stroke doctors and nurses (the app), stroke-unit and hospital managers (the dashboard, the simulation, the ROI report) |
 | **What do they buy?** | A yearly **software subscription (SaaS)** per hospital, plus a **one-time setup fee** for integration with hospital systems (FHIR where supported) and staff training |
-| **Draft price** | **€40,000 per hospital per year** + **€15,000 setup**. These are our assumptions: we test them in the market survey (#14) and against competitors (#12) |
+| **Draft price** | **€15,000 per hospital per year** + **€5,000 setup** (lowered from €40,000 + €15,000 on 2026-12-16). An add-on should cost less than the product it sits on: the CMS document on Viz.ai uses $25,000 a year per hospital as its worked example [51]. Still our assumption, to test with hospitals |
 | **Why would they pay?** | The ROI calculator shows each hospital the value of the minutes it saves, using its own numbers |
 | **Channel** | Direct sales to stroke centres, then the hospitals connected to them (hub and spoke). Later: a partnership with Viz.ai, since we add to its alerts |
 | **Later revenue** | Simulation studies sold as consulting ("test your pathway before you change it"); more urgent pathways (e.g. pulmonary embolism) on the same escalation engine |
@@ -41,10 +41,10 @@ extra thrombectomies x £2,297                       = cash saving for the healt
 | Patients' disability-free life gained (504 × 1.3 days) | **655 days** |
 | Cash saving from 2 extra thrombectomies | €5,283 |
 | **Total value per year** | **€161,019** |
-| Cost: year 1 / from year 2 | €55,000 / €40,000 |
-| **ROI year 1 / from year 2** | **193% / 303%** (about **€4 of value per €1**) |
-| Payback in year 1 | about 4 months |
-| **Break-even** | **130 minutes saved per year** (€40,000 ÷ €309), i.e. about 1 minute per treated patient |
+| Cost: year 1 / from year 2 | €20,000 / €15,000 |
+| **ROI year 1 / from year 2** | **705% / 973%** (about **€10.7 of value per €1**) |
+| Payback in year 1 | about 1.5 months |
+| **Break-even** | **49 minutes saved per year** (€15,000 ÷ €309), i.e. under half a minute per treated patient |
 
 ### Scenarios (sheet *Scenarios*)
 
@@ -56,9 +56,9 @@ extra thrombectomies x £2,297                       = cash saving for the healt
 | Extra thrombectomies per year | 0 | 2 | 5 |
 | Minutes saved per year | 90 | 504 | 1,530 |
 | Total value per year | €27,810 | €161,019 | €485,978 |
-| ROI from year 2 | **−30%** | **+303%** | **+1,115%** |
+| ROI from year 2 | **+85%** | **+973%** | **+3,140%** |
 
-The cautious case **loses money**. That is useful on the slide: it shows we did not only pick good numbers, and it gives the honest message, "we break even if we save about **130 minutes a year**, about one minute per treated patient." The pilot measures which case is true.
+At €15,000 even the cautious case **pays back** (+85%). At the old price of €40,000 it lost money (−30%). The honest message for the slide: "we break even if we save about **49 minutes a year**, under half a minute per treated patient." Remember that the value is value of care, not hospital cash, so a high ratio does not mean the hospital's budget grows. The pilot measures which case is true.
 
 ### What to say about the value (important)
 - The **€309 per minute** is a *net monetary benefit*: health gained (QALYs) valued at €80,000 per QALY, over 5 years, in the Netherlands. It is **value of care for patients and the health system, not cash in the hospital's account**. Say "value of care", not "profit".
@@ -71,9 +71,9 @@ The cautious case **loses money**. That is useful on the slide: it shows we did 
 | | Year 1 | Year 2 | Year 3 | Year 4 | Year 5 |
 | --- | --- | --- | --- | --- | --- |
 | Paying hospitals (end of year) | 0 | 1 | 3 | 6 | 10 |
-| Subscriptions | – | €40,000 | €120,000 | €240,000 | €400,000 |
-| Setup fees | – | €15,000 | €30,000 | €45,000 | €60,000 |
-| **Total revenue** | **–** | **€55,000** | **€150,000** | **€285,000** | **€460,000** |
+| Subscriptions | – | €15,000 | €45,000 | €90,000 | €150,000 |
+| Setup fees | – | €5,000 | €10,000 | €15,000 | €20,000 |
+| **Total revenue** | **–** | **€20,000** | **€55,000** | **€105,000** | **€170,000** |
 
 Year 1 is build and test; year 2 is the pilot (2.4/2.5); 3 paying hospitals by the end of year 3 is objective 3b in the goals page. Costs (salaries from Cleo's staffing table in 2.5, cloud, regulatory advice) go into the cash-flow and P&L in #22.
 
