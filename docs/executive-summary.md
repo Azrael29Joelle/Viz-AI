@@ -12,9 +12,9 @@
 
 **Vision.** A hospital where every stroke alert is answered and every minute is accounted for.
 
-**Value.** Each minute of faster thrombectomy is worth about €309 in health value and 1.3 days of disability-free life per patient, at no extra cost [8]. In our base case, a hospital saves about 500 minutes a year, worth about €4 for every €1 of subscription. The break-even point is about 130 minutes a year.
+**Value.** Each minute of faster thrombectomy is worth about €309 in health value and 1.3 days of disability-free life per patient, at no extra cost [8]. In our base case, a hospital saves about 500 minutes a year, worth about €10 for every €1 of subscription. The break-even point is about 49 minutes a year.
 
-**Business model.** A yearly software subscription per hospital (draft: €40,000) plus a setup fee, sold first to stroke centres and their spoke hospitals. **[TBD: market size and competitors, #12; survey findings, #14]**
+**Business model.** A yearly software subscription per hospital (draft: €15,000) plus a setup fee, sold first to stroke centres and their spoke hospitals. **[TBD: market size and competitors, #12; survey findings, #14]**
 
 **Plan.** Year 1: build and test on fictional cases. Year 2: a pilot at one hospital. Target: 3 paying hospitals by the end of year 3.
 
