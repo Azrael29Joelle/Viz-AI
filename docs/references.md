@@ -136,3 +136,18 @@ Checked online on 2026-12-14. Market reports are commercial forecasts and vendor
 [50] G. A. Moore, *Crossing the Chasm*, 3rd ed. New York, NY, USA: HarperBusiness, 2014.
 
 [51] Centers for Medicare & Medicaid Services, "Medicare Program; Hospital Inpatient Prospective Payment Systems... Final Policy Changes and Fiscal Year 2021 Rates," *Fed. Regist.*, vol. 85, p. 58432, Sep. 18, 2020. [Online]. Available: https://www.federalregister.gov/d/2020-19637 (see the section on ContaCT, the first Viz.ai stroke product: $25,000 per year per hospital is used as a worked example, not as a published price)
+
+
+Added for competitors and sustainability (2026-12-16, issues #45 and #43)
+
+[52] Aidoc, "Aidoc Raises $150 Million Series E...," PR Newswire, Apr. 29, 2026. [Online]. Available: https://www.prnewswire.com/il/news-releases/aidoc-raises-150-million-series-e-led-by-goldman-sachs-to-scale-clinical-ai-for-earlier-safer-diagnoses-302757181.html (vendor source)
+
+[53] Spok, "Customer ROI metrics." [Online]. Available: https://www.spok.com/?p=14981 (vendor source)
+
+[54] PerfectServe, "Best TigerConnect Competitors in 2026 for Healthcare Clinical Communication." [Online]. Available: https://www.perfectserve.com/blog/tigerconnect-competitors/ (vendor source)
+
+[55] TigerConnect, "Clinical Workflow Intelligence for Deeper Insights," datasheet, 2024. [Online]. Available: https://tigerconnect.com/wp-content/uploads/2024/03/datasheet-advanced-analytics.pdf (vendor source)
+
+[56] Pulsara, "10 Ways Pulsara Helps During Time-Sensitive Emergencies." [Online]. Available: https://www.pulsara.com/blog/10-ways-pulsara-helps-during-time-sensitive-emergencies (vendor source)
+
+[57] Amazon Web Services, "Understanding the Customer Carbon Footprint Tool (CCFT)," AWS Billing User Guide. [Online]. Available: https://docs.aws.amazon.com/awsaccountbilling/latest/aboutv2/ccft-overview.html (vendor documentation: monthly data, about 3 months delay, 1 kgCO2e resolution; used in Assignment 08, principle 1)
