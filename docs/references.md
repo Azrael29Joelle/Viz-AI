@@ -151,3 +151,9 @@ Added for competitors and sustainability (2026-12-16, issues #45 and #43)
 [56] Pulsara, "10 Ways Pulsara Helps During Time-Sensitive Emergencies." [Online]. Available: https://www.pulsara.com/blog/10-ways-pulsara-helps-during-time-sensitive-emergencies (vendor source)
 
 [57] Amazon Web Services, "Understanding the Customer Carbon Footprint Tool (CCFT)," AWS Billing User Guide. [Online]. Available: https://docs.aws.amazon.com/awsaccountbilling/latest/aboutv2/ccft-overview.html (vendor documentation: monthly data, about 3 months delay, 1 kgCO2e resolution; used in Assignment 08, principle 1)
+
+Added for the interim market survey (2026-12-26, issue #14). Both read in full text.
+
+[58] M. A. Kochis, L. R. Franko, K. Swierzewski, A. Parmar, S. Algeri, and R. M. Gartland, "Development and implementation of paging and escalation guidelines to improve interprofessional communication on surgical units," *BMJ Open Qual.*, vol. 14, no. 2, Art. no. e002995, 2025, doi: 10.1136/bmjoq-2024-002995.
+
+[59] K. J. O'Leary *et al.*, "Hospital-based clinicians' use of technology for patient care-related communication: A national survey," *J. Hosp. Med.*, vol. 12, no. 7, pp. 530–535, 2017, doi: 10.12788/jhm.2767.

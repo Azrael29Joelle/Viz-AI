@@ -2,6 +2,12 @@
 
 The syllabus asks for a market survey we ran ourselves (questionnaire, observation or interview) and its findings. Nobody has started it yet. Aim for **2-3 short interviews** before Midterm 2.
 
+## Interim: published surveys until we have our own results
+Not our data. Full table, limits and Hebrew version: [wiki Assignment 06](https://github.com/Azrael29Joelle/Viz-AI/wiki/Assignment-06-Market-Research-Tools).
+- When the responsible clinician did not respond, **44%** of nurses felt uncomfortable escalating to the senior resident and **61%** to the attending, while **95%** of attendings wanted to be contacted (243 surgical staff, one US hospital) [58].
+- **49%** of 620 US hospital clinicians received messages mainly by pager; **7.3%** had a secure messaging app that most clinicians used [59].
+- Not measured by either: how often *stroke alerts* go unanswered. Only our own survey or a pilot can show that.
+
 ## Who to talk to
 | Person | Why | Done |
 | --- | --- | --- |
