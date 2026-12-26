@@ -26,8 +26,8 @@ The final deck must cover theoretical, marketing and financial aspects, plus a f
 | 3.1 | Market survey we ran (questionnaire, observation or interview) and its findings | |
 | 3.2 | Market trends from the literature, segmentation, target markets, market size | |
 | 3.3 | Competitor analysis and positioning | |
-| 3.4 | SWOT, PEST | |
-| 3.5 | Strategic analysis based on models | |
+| 3.4 | SWOT, PESTLE (PEST plus Legal and Environmental) | |
+| 3.5 | Strategic analysis based on models: 2 are enough, **plus a mandatory Lean Canvas** | |
 | 3.6 | Marketing mix, distribution and advertising channels | |
 | 3.7 | Business model and pricing | |
 | 4 | **Financial plan** | 15% |
@@ -43,6 +43,11 @@ The final deck must cover theoretical, marketing and financial aspects, plus a f
 - **Week 8:** IP strategy, section 2.7.
 - **Week 10:** Lean Canvas team meeting, executive summary. Final: max 15 min, 13-14 content slides, 3-5 min Q&A.
 - **Week 12:** financial plan (4.1-4.6). The team leader fills in the final-presentation scheduling form.
+
+## Judging other teams (marketing plan presentations)
+- The team leader holds a "board meeting" with the team and watches the **two presentations assigned to us** in the lecturer's list.
+- Discuss each one as a team and judge fairly, using criteria 3.1-3.7.
+- Post detailed feedback for each of the two groups in the course's peer evaluation forum, and **write the number of the group you judged**.
 
 ## Lecture guidance
 - **Technological feasibility check:**

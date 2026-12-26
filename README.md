@@ -53,7 +53,13 @@ The full course requirements are summarized in [`docs/course-requirements.md`](d
 
 ---
 
-## Midterm 1: the video presentation (current)
+## Marketing plan: the video presentation (current)
+
+- **Deck (Canva, view-only):** https://www.canva.com/d/bidZ8I0FtOlPWxv
+- **Slide list, speakers and files:** [`docs/midterm2/README.md`](docs/midterm2/README.md)
+- **Script:** [`docs/midterm2/script.md`](docs/midterm2/script.md)
+
+## Midterm 1: the video presentation
 
 **"No Alert Left Unanswered"** is told as a story: Susan, a fictional 61-year-old having a stroke, waits 50 minutes for an unanswered alert to reach a doctor. Then we show how our add-on would have answered it 40 minutes sooner.
 
