@@ -7,15 +7,15 @@ The marketing plan of the venture, recorded as a video like the first presentati
 ## The deck (Canva)
 **View:** https://www.canva.com/d/bidZ8I0FtOlPWxv
 
-- Photo-based design in red, white and black, with a real photograph on every slide. The speaker notes hold the script.
+- Photo-based design in red, white and black, with a real photograph on every slide except the references. The speaker notes hold the script.
 - The edit link is shared inside the team only, not here, because this repo is public.
 - If the view link doesn't open for you, ask Joelle to share the design with you in Canva.
 - Copies: [PDF](marketing-plan-slides.pdf), [PowerPoint](marketing-plan-slides.pptx). Canva is the main version.
 
 | # | Slide | Judging criterion | Speaker | Sources on the slide |
 | --- | --- | --- | --- | --- |
-| 1 | No Alert Left Unanswered (title, logo, team) | | Joelle | |
-| 2 | One missed alert: the problem and the solution | | Joelle | [46] |
+| 1 | No Alert Left Unanswered (title, logo, team and what each person worked on) | | Joelle | |
+| 2 | Susan's story, the problem and the solution | | Joelle | [46] |
 | 3 | Market research: published survey (who, how, findings), our planned study, a sample question | 3.1 | Hiba | [58], [59] |
 | 4 | The market: trends, segments, size | 3.2 | Cleopatra | [38], [41], [42], [43] |
 | 5 | Competitors and our position | 3.3 | Doaa | [21], [29], [30], [44], [46], [47], [55] |
@@ -23,7 +23,8 @@ The marketing plan of the venture, recorded as a video like the first presentati
 | 7 | Our strategy: BCG and the chasm | 3.5 | Doaa | [49], [50] |
 | 8 | Lean Canvas (mandatory) | 3.5 | Joelle | |
 | 9 | Marketing mix, channels, advertising, price | 3.6, 3.7 | Cleopatra | [8], [51] |
-| 10 | References, back to Susan | | Joelle | all of the above |
+| 10 | Back to Susan (closing) | | Joelle | |
+| 11 | References | | nobody speaks | all of the above |
 
 About 6 minutes in total, about a minute and a half each.
 
@@ -50,4 +51,4 @@ All free to use (CC0), cropped, and darkened on some slides. They are illustrati
 - The survey results on slide 3 are **published** ones [58], [59], from the US and not about stroke. Our own survey has not been run yet, so never present them as ours. **Still open for criterion 3.1**, which asks for research we carried out.
 - Price, goal and market size are our own assumptions and calculations.
 - Reference numbers follow [`docs/references.md`](../references.md).
-- The lecturer asked for around 6-8 slides. We have 8 content slides, plus the title and the references.
+- The lecturer asked for around 6-8 slides. We have 8 content slides, plus the title, a short closing slide and the references (11 in total).

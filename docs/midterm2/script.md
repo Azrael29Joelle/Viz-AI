@@ -1,27 +1,27 @@
 # Marketing plan video: script
 
-**No Alert Left Unanswered** · 10 slides · about 6 minutes
+**No Alert Left Unanswered** · 11 slides · about 6 minutes
 
 Everyone has the same amount to say: about 190 words, roughly a minute and a half. The same text is in the speaker notes. Say it in your own words; don't read it.
 
 | Speaker | Slides | What you present | Based on your work | Words |
 |---|---|---|---|---|
-| Joelle | 1, 2, 8, 10 | Opening, problem and solution, Lean Canvas, closing | Team leader; strategy and Lean Canvas (#42, #47) | 203 |
+| Joelle | 1, 2, 8, 10 | Team introduction, Susan, problem and solution, Lean Canvas, closing | Team leader; strategy and Lean Canvas (#42, #47) | 209 |
 | Hiba | 3, 6 | Market research, SWOT and PESTLE | PESTLE social and environmental (#38), technology decisions (#46) | 203 |
 | Cleopatra | 4, 9 | Market and trends, marketing mix, price, advertising | Customers, segments, business model, marketing mix (#44) | 191 |
 | Doaa | 5, 7 | Competitors, BCG, crossing the chasm | Competitors, life cycle, BCG, chasm (#45) | 188 |
 
-## Slide 1: Title (Joelle)
+## Slide 1: Title and team (Joelle)
 
-Hi, we're Joelle, Hiba, Doaa and Cleopatra, and this is No Alert Left Unanswered. Last time we showed you the technology. Today: who will buy it, and why from us.
+Hi, I'm Joelle, the team leader. Hiba worked on SWOT and PESTLE, Doaa on competitors, and Cleopatra on customers and price. Last time we showed you the technology. Today: who will buy No Alert Left Unanswered, and why from us.
 
-## Slide 2: Problem and solution (Joelle)
+## Slide 2: Susan, the problem and the solution (Joelle)
 
-Remember Susan, our fictional patient? Her stroke alert was sent at 9:20 and answered at 10:10. Fifty minutes.
+Meet Susan, our fictional patient. She is having a stroke. Her alert was sent at 9:20 and answered at 10:10. Fifty minutes.
 
 The problem, in one sentence: when the on-call doctor misses a stroke alert, someone has to notice, and chase the next doctor by hand.
 
-The solution, in one sentence: our add-on passes every unanswered alert to the next doctor, using rules the hospital has already tested in a simulation. Hiba, how do we check that this problem is real?
+The solution, in one sentence: our add-on passes every unanswered alert to the next doctor, using rules the hospital has already tested in a simulation. Hiba, is this problem real?
 
 ## Slide 3: Market research (Hiba)
 
@@ -61,7 +61,7 @@ So we start with stroke alerts only. We include a smaller hospital in the pilot,
 
 ## Slide 8: Lean Canvas (Joelle)
 
-This is our Lean Canvas. The heart of it is our promise: every stroke alert gets an answer, and every change is tested before it goes live. Think of a flight simulator for stroke alerts.
+The heart of our Lean Canvas is our promise: every stroke alert gets an answer, and every change is tested before it goes live. Think of a flight simulator for stroke alerts.
 
 And our unfair advantage? To be honest, we don't have one yet. It could come from what we learn across several hospitals. Cleopatra, how do we sell it?
 
@@ -73,11 +73,15 @@ We propose 15 thousand euros a year, plus 5 thousand for setup. A Dutch study va
 
 Our goal: three paying hospitals by the end of year three. Joelle, back to Susan.
 
-## Slide 10: References and closing (Joelle)
+## Slide 10: Back to Susan (Joelle)
 
 With our rules, Susan's alert doesn't wait for someone to notice. It moves on. We are looking for the first hospital to run a simulation with us.
 
 No alert left unanswered. Thank you.
+
+## Slide 11: References
+
+Nobody speaks. Show it for two seconds.
 
 ## If you are asked
 
