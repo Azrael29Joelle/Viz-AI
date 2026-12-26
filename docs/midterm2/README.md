@@ -7,7 +7,7 @@ The marketing plan of the venture, recorded as a video like the first presentati
 ## The deck (Canva)
 **View:** https://www.canva.com/d/bidZ8I0FtOlPWxv
 
-- Same red and white design as the first presentation. The speaker notes hold the script.
+- Photo-based design in red, white and black, with a real photograph on every slide. The speaker notes hold the script.
 - The edit link is shared inside the team only, not here, because this repo is public.
 - If the view link doesn't open for you, ask Joelle to share the design with you in Canva.
 - Copies: [PDF](marketing-plan-slides.pdf), [PowerPoint](marketing-plan-slides.pptx). Canva is the main version.
@@ -29,6 +29,22 @@ About 6 minutes in total, about a minute and a half each.
 
 ## Script
 [`script.md`](script.md) has who says what, the answers to likely questions, and the recording checklist.
+
+## Photos
+All free to use (CC0), cropped, and darkened on some slides. They are illustrations: the people and hospitals in them have no connection to our project.
+
+| Slide | Photo |
+| --- | --- |
+| 1 | [Ambulance at night](https://www.rawpixel.com/image/5960032/free-public-domain-cc0-photo), rawpixel |
+| 2 | [Male Nurse](https://stocksnap.io/photo/male-nurse-FVE8PSHMKY), Direct Media, StockSnap |
+| 3 | [Surgeon Scrubs](https://stocksnap.io/photo/surgeon-scrubs-ET9TSSX4H6), Matthew Henry, StockSnap |
+| 4 | [Health Care](https://stocksnap.io/photo/health-care-0DCSAGJ9CM), Direct Media, StockSnap |
+| 5 | [Male Doctor](https://stocksnap.io/photo/male-doctor-SM1VMTYTTQ), Direct Media, StockSnap |
+| 6 | [Hospital corridor](https://www.rawpixel.com/image/6080407/corridor-point-nandaumll-hospital), rawpixel |
+| 7 | [Wooden bridge](https://www.rawpixel.com/image/5928016/photo-image-public-domain-trees-wood), rawpixel |
+| 8 | [Cockpit](https://www.rawpixel.com/image/8729631/photo-image-public-domain-mask), rawpixel |
+| 9 | [Empty congress seats](https://www.rawpixel.com/image/5938996/empty-seats-congress), rawpixel |
+| 10 | [Corridor](https://www.rawpixel.com/image/5945489/free-public-domain-cc0-photo), rawpixel |
 
 ## Good to know
 - The survey results on slide 3 are **published** ones [58], [59], from the US and not about stroke. Our own survey has not been run yet, so never present them as ours. **Still open for criterion 3.1**, which asks for research we carried out.
