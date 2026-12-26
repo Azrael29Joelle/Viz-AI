@@ -1,15 +1,15 @@
 # Marketing plan video: script
 
-**No Alert Left Unanswered** · 8 slides · about 6 minutes
+**No Alert Left Unanswered** · 10 slides · about 6 minutes
 
-Everyone has the same amount to say: about 180 words, roughly a minute and a half. The same text is in the speaker notes. Say it in your own words; don't read it.
+Everyone has the same amount to say: about 190 words, roughly a minute and a half. The same text is in the speaker notes. Say it in your own words; don't read it.
 
 | Speaker | Slides | What you present | Based on your work | Words |
 |---|---|---|---|---|
-| Joelle | 1, 2, 8 | Opening, problem and solution, Susan, closing | Team leader; strategy and Lean Canvas (#42, #47) | 182 |
-| Cleopatra | 3, 7 | Customers, market, business model and price | Customers, segments, business model, marketing mix (#44) | 191 |
-| Doaa | 4, 6 | Competitors, BCG, crossing the chasm | Competitors, life cycle, BCG, chasm (#45) | 178 |
-| Hiba | 5, 7 | SWOT and PEST, safe installation in the hospital | PESTLE social and environmental (#38), architecture decisions (#46) | 177 |
+| Joelle | 1, 2, 8, 10 | Opening, problem and solution, Lean Canvas, closing | Team leader; strategy and Lean Canvas (#42, #47) | 203 |
+| Hiba | 3, 6 | Market research, SWOT and LEPEST | PESTLE social and environmental (#38), technology decisions (#46) | 192 |
+| Cleopatra | 4, 9 | Market and trends, marketing mix, price, advertising | Customers, segments, business model, marketing mix (#44) | 191 |
+| Doaa | 5, 7 | Competitors, BCG, crossing the chasm | Competitors, life cycle, BCG, chasm (#45) | 188 |
 
 ## Slide 1: Title (Joelle)
 
@@ -17,23 +17,27 @@ Hi, we're Joelle, Hiba, Doaa and Cleopatra, and this is No Alert Left Unanswered
 
 ## Slide 2: Problem and solution (Joelle)
 
-Remember Susan? She is our fictional patient. Her stroke alert was sent at 9:20 and answered at 10:10. Fifty minutes.
+Remember Susan, our fictional patient? Her stroke alert was sent at 9:20 and answered at 10:10. Fifty minutes.
 
-So the problem, in one sentence: when the on-call doctor misses a stroke alert, someone has to notice, and chase the next doctor by hand. Susan is fictional, but one American hospital described exactly this.
+The problem, in one sentence: when the on-call doctor misses a stroke alert, someone has to notice, and chase the next doctor by hand.
 
-The solution, in one sentence: our add-on passes every unanswered alert to the next doctor, using rules the hospital has already tested in a simulation.
+The solution, in one sentence: our add-on passes every unanswered alert to the next doctor, using rules the hospital has already tested in a simulation. Hiba, how do we check that this problem is real?
 
-Cleopatra, who needs this first?
+## Slide 3: Market research (Hiba)
 
-## Slide 3: The market (Cleopatra)
+We planned a survey, interviews and an observation, all around one question: what happens when nobody answers a stroke alert? We expect at least 40 percent of staff to have seen an alert wait more than ten minutes. If not, we were wrong.
 
-We start with Israel's eleven thrombectomy centers, the hospitals that can remove the clot. According to the State Comptroller, six of them depend on one specialist. They are our first customers. Through them we reach the hospitals that send them patients.
+We have not run it yet, because hospital staff can take part only after the college ethics committee approves. So we started with published surveys. In one American hospital, 61 percent of surgical nurses felt uncomfortable contacting the attending when a doctor didn't respond. But 95 percent of attendings wanted that call. Cleopatra, how big is the market?
 
-At our price, Israel is worth about 165 thousand euros a year. The United States could reach 30 million at most.
+## Slide 4: The market (Cleopatra)
 
-We haven't run our own survey yet, so we started with a published one, from surgical teams in one American hospital. When the doctor didn't respond, 61 percent of nurses felt uncomfortable going to the attending. But 95 percent of attendings wanted that call. Next, we ask stroke teams. Doaa, who are our competitors?
+We start with Israel's eleven thrombectomy centers, the hospitals that can remove the clot. Six of them depend on one specialist. Through them we reach the hospitals that send them patients, and later, hospital networks.
 
-## Slide 4: Competitors (Doaa)
+Three trends matter. Specialists are missing: Israel has 25 stroke neurologists, and 39 are recommended. Large stroke centers adopt AI first. And stroke AI is forecast to grow 38 percent a year.
+
+At our price, Israel is worth about 165 thousand euros a year, and the United States 30 million at most. Doaa, who are our competitors?
+
+## Slide 5: Competitors (Doaa)
 
 We compared four companies, using public information. Viz.ai finds the stroke and alerts the team. TigerConnect, Spok and PerfectServe already escalate when nobody answers. So, to be honest, escalation by itself is not our advantage.
 
@@ -41,39 +45,37 @@ Look at the last row. We found no company that lets a hospital simulate its own 
 
 That is our position: test first, then go live. Hiba, what helps us, and what stands in our way?
 
-## Slide 5: SWOT and PEST (Hiba)
+## Slide 6: SWOT and LEPEST (Hiba)
 
-Our strength is that hospitals can test before they commit, and keep the system they already have. Our weakness: we have no partner hospital yet, and no clinical or regulatory expert.
+Our strength: hospitals test before they commit. Our weakness: no partner hospital yet, and no clinical or regulatory expert. The opportunity: specialists are few, and staff are tired of alarms. The threats: strong competitors, and medical-device approval.
 
-The opportunity is that specialists are few, and staff are tired of alarms. The threats are strong competitors and medical-device approval.
+LEPEST explains why. Legally, medical data is protected, so we store only times and roles. Economically, budgets are tight. Politically, Israel supports digital health. Environmentally, computing uses energy, so we keep the system small. Socially, every extra message adds load. Technologically, alert tools exist, so we connect to them. Doaa, what is our strategy?
 
-PEST explains why. Politically, Israel supports digital health. Economically, budgets are tight, so we must prove our value. Socially, every extra message adds to the load, so we count messages too. Technologically, alert tools exist, so we connect to them. Doaa, what is our strategy?
-
-## Slide 6: Our strategy (Doaa)
+## Slide 7: Our strategy (Doaa)
 
 In the BCG matrix we are a Question Mark: the market is growing fast, and our share is zero. To become a Star, we must win one narrow niche.
 
-The hard part is the chasm. A large academic center may be happy to try something new. The early majority wants proof from a hospital like their own.
+The second model is the chasm. A large academic center may be happy to try something new. The early majority wants proof from a hospital like their own.
 
-So we start with stroke alerts only. We include a smaller hospital in the pilot. And we begin with a simulation that never touches the live system. Cleopatra, how do we make money?
+So we start with stroke alerts only. We include a smaller hospital in the pilot, so the proof comes from a peer. And we begin with a simulation that never touches the live system. Joelle, show us the whole business on one page.
 
-## Slide 7: Marketing mix and business model (Cleopatra)
+## Slide 8: Lean Canvas (Joelle)
 
-The hospital pays, the stroke team uses it, and the patient benefits. We sell directly to the centers, and show a demo on made-up alerts.
+This is our Lean Canvas. The heart of it is our promise: every stroke alert gets an answer, and every change is tested before it goes live. Think of a flight simulator for stroke alerts.
 
-We propose 15 thousand euros a year, plus 5 thousand for setup. A Dutch study values each minute of faster treatment at 309 euros of health. So saving 49 minutes a year covers the subscription. That is value of care, not hospital profit. Hiba, how does it go live safely?
+And our unfair advantage? To be honest, we don't have one yet. It could come from what we learn across several hospitals. Cleopatra, how do we sell it?
 
-## Slide 7: Marketing mix and business model (Hiba)
+## Slide 9: Marketing mix, price and advertising (Cleopatra)
 
-In four steps. We map who is on call. We simulate the rules. We run silently, without sending real alerts. Only then, with the hospital's approval, we go live.
+The hospital pays, the stroke team uses it, and the patient benefits. We sell directly to the centers. We advertise where stroke doctors already are: at conferences, with a live demo on made-up alerts, and later with our pilot results.
 
-The same rules engine runs in the simulation and in real life, so the test reflects the real product. We also store only times and roles, with no scans and no patient names. And the hospital gets a dashboard and a report that show exactly what changed. Joelle, back to Susan.
+We propose 15 thousand euros a year, plus 5 thousand for setup. A Dutch study values each minute of faster treatment at 309 euros of health. So 49 minutes saved in a year cover the subscription. That is value of care, not hospital profit.
 
-## Slide 8: References and closing (Joelle)
+Our goal: three paying hospitals by the end of year three. Joelle, back to Susan.
 
-With our rules, Susan's alert doesn't wait for someone to notice. It moves on. We can't promise she is treated 40 minutes sooner. We can promise that nobody has to guess whether her alert was answered.
+## Slide 10: References and closing (Joelle)
 
-Our goal is three paying hospitals by the end of year three. We are looking for the first one to run a simulation with us.
+With our rules, Susan's alert doesn't wait for someone to notice. It moves on. We are looking for the first hospital to run a simulation with us.
 
 No alert left unanswered. Thank you.
 
@@ -87,7 +89,11 @@ No alert left unanswered. Thank you.
 
 **Then why not just buy PerfectServe?** Its escalation is proven. What we didn't find is a way to test your own rules before switching them on. We could also connect to systems like it.
 
-**What did your survey find?** We have not run our own yet. The questionnaire and interview guide are ready, and we need hospital staff to agree to take part. The numbers on slide 3 come from a published survey of surgical staff in one US hospital [58]. They show that people hesitate to escalate, but they are not about stroke teams.
+**What did your survey find?** We have not run our own yet. The questions are ready, but the college ethics committee must approve before we ask hospital staff. The numbers on slide 3 come from a published survey of surgical staff in one US hospital [58] and from a US national survey [59]. They show that people hesitate to escalate, but they are not about stroke teams.
+
+**Why did you show a result against you?** In the national survey, 88.7% said late text messages happened less than once a week or never [59]. It is about ordinary messages, not stroke alerts, but it is one more reason to run our own survey.
+
+**What is not on the Lean Canvas yet?** An unfair advantage. We say so openly. It could come from rules and timelines from several hospitals.
 
 **Where does 49 minutes come from?** €15,000 divided by €309 per minute is about 49. The €309 is the value of better health in a Dutch model [8], not money the hospital receives. Setup cost is not included; with it, the first year needs about 65 minutes.
 
@@ -95,8 +101,8 @@ No alert left unanswered. Thank you.
 
 ## Recording checklist
 
-- [ ] Keep the camera window in the bottom-right corner. It is empty on slides 3 to 7
+- [ ] Keep the camera window in the bottom-right corner. It is empty on slides 3 to 9
 - [ ] Say the numbers exactly as they appear on the slide
-- [ ] Slide 3: say clearly that the survey is published, not ours
+- [ ] Slide 3: say clearly that the survey results are published ones, not ours
 - [ ] Compress the video to under 250 MB (the first one was 22 MB after compression)
 - [ ] Upload it, set the link so that anyone with it can view, and test it in a private browser window

@@ -12,16 +12,18 @@ The marketing plan of the venture, recorded as a video like the first presentati
 - If the view link doesn't open for you, ask Joelle to share the design with you in Canva.
 - Copies: [PDF](marketing-plan-slides.pdf), [PowerPoint](marketing-plan-slides.pptx). Canva is the main version.
 
-| # | Slide | Speaker | Sources on the slide |
-| --- | --- | --- | --- |
-| 1 | No Alert Left Unanswered (title, logo, team) | Joelle | |
-| 2 | One missed alert: the problem and the solution | Joelle | [46] |
-| 3 | The market | Cleopatra | [38], [41], [42], [58] |
-| 4 | Competitors | Doaa | [21], [29], [30], [44], [46], [47], [55] |
-| 5 | SWOT and PEST | Hiba | [7], [8], [14], [29], [30], [31], [42] |
-| 6 | Our strategy: BCG and the chasm | Doaa | [49], [50] |
-| 7 | Marketing mix and business model | Cleopatra, then Hiba | [8], [51] |
-| 8 | References, back to Susan | Joelle | all of the above |
+| # | Slide | Judging criterion | Speaker | Sources on the slide |
+| --- | --- | --- | --- | --- |
+| 1 | No Alert Left Unanswered (title, logo, team) | | Joelle | |
+| 2 | One missed alert: the problem and the solution | | Joelle | [46] |
+| 3 | Market research: our plan, a sample question, published findings | 3.1 | Hiba | [58], [59] |
+| 4 | The market: trends, segments, size | 3.2 | Cleopatra | [38], [41], [42], [43] |
+| 5 | Competitors and our position | 3.3 | Doaa | [21], [29], [30], [44], [46], [47], [55] |
+| 6 | SWOT and LEPEST | 3.4 | Hiba | [7], [8], [14], [15], [19], [29], [30], [31], [42] |
+| 7 | Our strategy: BCG and the chasm | 3.5 | Doaa | [49], [50] |
+| 8 | Lean Canvas (mandatory) | 3.5 | Joelle | |
+| 9 | Marketing mix, channels, advertising, price | 3.6, 3.7 | Cleopatra | [8], [51] |
+| 10 | References, back to Susan | | Joelle | all of the above |
 
 About 6 minutes in total, about a minute and a half each.
 
@@ -29,6 +31,7 @@ About 6 minutes in total, about a minute and a half each.
 [`script.md`](script.md) has who says what, the answers to likely questions, and the recording checklist.
 
 ## Good to know
-- The survey on slide 3 is a **published** one [58]: surgical staff in one US hospital, not stroke teams. Our own survey has not been run yet, so never present it as ours.
+- The survey results on slide 3 are **published** ones [58], [59], from the US and not about stroke. Our own survey has not been run yet, so never present them as ours. **Still open for criterion 3.1**, which asks for research we carried out.
 - Price, goal and market size are our own assumptions and calculations.
-- Reference numbers follow [`docs/references.md`](../references.md). [58] is added there by PR #62.
+- Reference numbers follow [`docs/references.md`](../references.md).
+- The lecturer asked for around 6-8 slides. We have 8 content slides, plus the title and the references.

@@ -17,6 +17,7 @@ Not our data. Full table, limits and Hebrew version: [wiki Assignment 06](https:
 | Someone whose relative had a stroke (optional) | The human side | [ ] |
 
 ## Rules
+- **Before asking any real participant:** get approval from the college ethics committee (lecture on market research).
 - Do not ask for or write down patient data, real names or the hospital's name unless the person agrees.
 - Say that it is a student project and the answers are anonymous.
 - Take notes by hand or with the person's consent. No AI tool on the raw notes if they contain personal details.
