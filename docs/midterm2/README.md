@@ -16,10 +16,10 @@ The marketing plan of the venture, recorded as a video like the first presentati
 | --- | --- | --- | --- | --- |
 | 1 | No Alert Left Unanswered (title, logo, team) | | Joelle | |
 | 2 | One missed alert: the problem and the solution | | Joelle | [46] |
-| 3 | Market research: our plan, a sample question, published findings | 3.1 | Hiba | [58], [59] |
+| 3 | Market research: published survey (who, how, findings), our planned study, a sample question | 3.1 | Hiba | [58], [59] |
 | 4 | The market: trends, segments, size | 3.2 | Cleopatra | [38], [41], [42], [43] |
 | 5 | Competitors and our position | 3.3 | Doaa | [21], [29], [30], [44], [46], [47], [55] |
-| 6 | SWOT and LEPEST | 3.4 | Hiba | [7], [8], [14], [15], [19], [29], [30], [31], [42] |
+| 6 | SWOT and PESTLE | 3.4 | Hiba | [7], [8], [14], [15], [19], [29], [30], [31], [42] |
 | 7 | Our strategy: BCG and the chasm | 3.5 | Doaa | [49], [50] |
 | 8 | Lean Canvas (mandatory) | 3.5 | Joelle | |
 | 9 | Marketing mix, channels, advertising, price | 3.6, 3.7 | Cleopatra | [8], [51] |

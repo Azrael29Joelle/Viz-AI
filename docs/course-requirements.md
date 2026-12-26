@@ -26,7 +26,7 @@ The final deck must cover theoretical, marketing and financial aspects, plus a f
 | 3.1 | Market survey we ran (questionnaire, observation or interview) and its findings | |
 | 3.2 | Market trends from the literature, segmentation, target markets, market size | |
 | 3.3 | Competitor analysis and positioning | |
-| 3.4 | SWOT, LEPEST (PEST plus Legal and Environmental) | |
+| 3.4 | SWOT, PESTLE (PEST plus Legal and Environmental) | |
 | 3.5 | Strategic analysis based on models: 2 are enough, **plus a mandatory Lean Canvas** | |
 | 3.6 | Marketing mix, distribution and advertising channels | |
 | 3.7 | Business model and pricing | |

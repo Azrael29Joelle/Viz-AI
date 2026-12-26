@@ -7,7 +7,7 @@ Everyone has the same amount to say: about 190 words, roughly a minute and a hal
 | Speaker | Slides | What you present | Based on your work | Words |
 |---|---|---|---|---|
 | Joelle | 1, 2, 8, 10 | Opening, problem and solution, Lean Canvas, closing | Team leader; strategy and Lean Canvas (#42, #47) | 203 |
-| Hiba | 3, 6 | Market research, SWOT and LEPEST | PESTLE social and environmental (#38), technology decisions (#46) | 192 |
+| Hiba | 3, 6 | Market research, SWOT and PESTLE | PESTLE social and environmental (#38), technology decisions (#46) | 203 |
 | Cleopatra | 4, 9 | Market and trends, marketing mix, price, advertising | Customers, segments, business model, marketing mix (#44) | 191 |
 | Doaa | 5, 7 | Competitors, BCG, crossing the chasm | Competitors, life cycle, BCG, chasm (#45) | 188 |
 
@@ -25,9 +25,9 @@ The solution, in one sentence: our add-on passes every unanswered alert to the n
 
 ## Slide 3: Market research (Hiba)
 
-We planned a survey, interviews and an observation, all around one question: what happens when nobody answers a stroke alert? We expect at least 40 percent of staff to have seen an alert wait more than ten minutes. If not, we were wrong.
+We started with a published survey. In one American hospital, 243 surgical staff answered an anonymous online questionnaire about what happens when a doctor doesn't answer. 61 percent of nurses felt uncomfortable contacting the attending, the senior doctor in charge. But 95 percent of attendings wanted that call. After three months with clear rules, more nurses said they got answers in reasonable time at night. So people hesitate, and clear rules help.
 
-We have not run it yet, because hospital staff can take part only after the college ethics committee approves. So we started with published surveys. In one American hospital, 61 percent of surgical nurses felt uncomfortable contacting the attending when a doctor didn't respond. But 95 percent of attendings wanted that call. Cleopatra, how big is the market?
+That survey is not about stroke, and it is not ours. So we planned our own survey, interviews and an observation. Before we ask hospital staff, we need approval from the college ethics committee. Cleopatra, how big is the market?
 
 ## Slide 4: The market (Cleopatra)
 
@@ -45,11 +45,11 @@ Look at the last row. We found no company that lets a hospital simulate its own 
 
 That is our position: test first, then go live. Hiba, what helps us, and what stands in our way?
 
-## Slide 6: SWOT and LEPEST (Hiba)
+## Slide 6: SWOT and PESTLE (Hiba)
 
 Our strength: hospitals test before they commit. Our weakness: no partner hospital yet, and no clinical or regulatory expert. The opportunity: specialists are few, and staff are tired of alarms. The threats: strong competitors, and medical-device approval.
 
-LEPEST explains why. Legally, medical data is protected, so we store only times and roles. Economically, budgets are tight. Politically, Israel supports digital health. Environmentally, computing uses energy, so we keep the system small. Socially, every extra message adds load. Technologically, alert tools exist, so we connect to them. Doaa, what is our strategy?
+PESTLE explains why. Politically, Israel supports digital health. Economically, budgets are tight. Socially, every extra message adds load. Technologically, alert tools exist, so we connect to them. Legally, medical data is protected, so we store only times and roles. Environmentally, computing uses energy, so we keep the system small. Doaa, what is our strategy?
 
 ## Slide 7: Our strategy (Doaa)
 
