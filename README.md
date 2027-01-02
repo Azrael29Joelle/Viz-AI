@@ -26,12 +26,14 @@ Over the semester we build a full **business plan** for a technology venture and
 
 ## Team
 
-| GitHub |
-| --- |
-| [@Azrael29Joelle](https://github.com/Azrael29Joelle) (team leader) |
-| [@doaa-ab](https://github.com/doaa-ab) |
-| [@HiBA-Kl](https://github.com/HiBA-Kl) |
-| [@cleopatraka](https://github.com/cleopatraka) |
+| Name | שם (as we write it in Hebrew) | GitHub |
+| --- | --- | --- |
+| Joelle (team leader) | ג'ואל | [@Azrael29Joelle](https://github.com/Azrael29Joelle) |
+| Hiba | הבה | [@HiBA-Kl](https://github.com/HiBA-Kl) |
+| Doaa | דועאא | [@doaa-ab](https://github.com/doaa-ab) |
+| Cleopatra | קליופטרה | [@cleopatraka](https://github.com/cleopatraka) |
+
+In Hebrew course submissions: **ראש הצוות: ג'ואל · חברי הצוות: הבה, דועאא, קליופטרה**
 
 ## How we work
 
